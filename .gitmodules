@@ -1,0 +1,6 @@
+[submodule "cyd_lgfx_test/components/LovyanGFX"]
+	path = cyd_lgfx_test/components/LovyanGFX
+	url = https://github.com/lovyan03/LovyanGFX.git
+[submodule "cyd_lgfx_test/components/JPEGDEC/JPEGDEC"]
+	path = cyd_lgfx_test/components/JPEGDEC/JPEGDEC
+	url = https://github.com/bitbank2/JPEGDEC.git

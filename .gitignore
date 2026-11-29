@@ -1,0 +1,21 @@
+# Only track these two projects; ignore everything else at the root
+/*
+!/.gitignore
+!/.gitmodules
+!/README.md
+!/cam_udp_tx/
+!/cyd_lgfx_test/
+
+# ESP-IDF build output and intermediates
+build/
+managed_components/
+sdkconfig.old
+*.o
+*.a
+*.d
+*.elf
+*.bin
+*.map
+*.obj
+.cache/
+.vscode/
